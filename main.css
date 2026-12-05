@@ -3571,3 +3571,487 @@ section[id] {
     padding-bottom: 4.5rem;
   }
 }
+
+.achievements-section {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(242, 140, 40, 0.09), transparent 22rem),
+    var(--school-white);
+}
+
+.achievements-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.55fr);
+  align-items: end;
+  gap: 2rem;
+}
+
+.achievements-heading h2 {
+  color: var(--school-blue-dark);
+}
+
+.achievements-intro {
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--school-orange);
+  color: #4a515c;
+  line-height: 1.7;
+}
+
+.achievement-slider {
+  position: relative;
+}
+
+.achievement-slider .carousel-inner,
+.achievement-slider .carousel-item,
+.achievement-slider .carousel-item > .row,
+.achievement-slider .carousel-item > .row > [class*="col-"] {
+  height: 20rem;
+}
+
+.achievement-slide-card {
+  display: grid;
+  grid-template-columns: minmax(9rem, 42%) minmax(0, 1fr);
+  height: 20rem;
+  min-height: 20rem;
+  overflow: hidden;
+  border: 1px solid #dce3ed;
+  border-radius: 1.15rem;
+  color: var(--school-black);
+  background: var(--school-white);
+  box-shadow: 0 0.75rem 2rem rgba(8, 29, 61, 0.09);
+}
+
+.achievement-slide-card > img {
+  width: 100%;
+  height: 100%;
+  min-height: 20rem;
+  object-fit: cover;
+}
+
+.achievement-slide-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.1rem, 2vw, 1.65rem);
+  background:
+    linear-gradient(145deg, rgba(18, 52, 106, 0.04), transparent 55%);
+}
+
+.achievement-slide-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.8rem;
+  color: var(--school-orange);
+  font-size: 0.68rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.achievement-slide-meta span {
+  display: grid;
+  width: 2.15rem;
+  height: 2.15rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--school-white);
+  background: var(--school-blue);
+  font-size: 0.75rem;
+  letter-spacing: 0;
+}
+
+.achievement-slide-copy h3 {
+  margin: 0 0 0.65rem;
+  color: var(--school-blue-dark);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 850;
+  line-height: 1.22;
+}
+
+.achievement-slide-copy p {
+  margin: 0;
+  color: #4a515c;
+  font-size: clamp(0.78rem, 1.2vw, 0.92rem);
+  line-height: 1.55;
+}
+
+.achievement-slide-copy a {
+  color: var(--school-blue);
+  font-weight: 800;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.achievement-slide-link {
+  text-decoration: none;
+}
+
+.achievement-slide-link-copy {
+  background:
+    linear-gradient(145deg, rgba(242, 140, 40, 0.09), transparent 60%),
+    var(--school-white);
+}
+
+.achievement-slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-top: 1.25rem;
+}
+
+.achievement-slider-control {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid #ccd6e3;
+  border-radius: 50%;
+  color: var(--school-blue-dark);
+  background: var(--school-white);
+  font-size: 1.05rem;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.achievement-slider-control:hover,
+.achievement-slider-control:focus-visible {
+  border-color: var(--school-blue);
+  color: var(--school-white);
+  background: var(--school-blue);
+}
+
+.achievement-slider-indicators.carousel-indicators {
+  position: static;
+  display: flex;
+  width: auto;
+  margin: 0;
+  gap: 0.45rem;
+}
+
+.achievement-slider-indicators [data-bs-target] {
+  width: 0.55rem;
+  height: 0.55rem;
+  margin: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #b8c2d0;
+  opacity: 1;
+}
+
+.achievement-slider-indicators .active {
+  background: var(--school-orange);
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.achievement-card {
+  position: relative;
+  min-height: 12.5rem;
+  overflow: hidden;
+  border: 1px solid rgba(18, 52, 106, 0.12);
+  border-top: 4px solid var(--school-orange);
+  border-radius: 1rem;
+  background:
+    linear-gradient(135deg, rgba(18, 52, 106, 0.035), transparent 48%),
+    var(--school-white);
+  box-shadow: 0 0.7rem 1.8rem rgba(8, 29, 61, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-0.15rem);
+  box-shadow: 0 1rem 2.2rem rgba(8, 29, 61, 0.14);
+}
+
+.achievement-card-featured {
+  grid-column: 1 / -1;
+  min-height: 11.5rem;
+  border-top-color: var(--school-blue);
+  background:
+    radial-gradient(circle at 92% 15%, rgba(242, 140, 40, 0.14), transparent 12rem),
+    linear-gradient(135deg, #edf2f9 0%, var(--school-white) 72%);
+}
+
+.achievement-card-copy {
+  height: 100%;
+  padding: clamp(1.25rem, 2.4vw, 1.75rem);
+}
+
+.achievement-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+  color: var(--school-orange);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+.achievement-card-number {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--school-white);
+  background: var(--school-blue);
+  font-size: 0.78rem;
+  letter-spacing: 0;
+}
+
+.achievement-card-copy h3 {
+  margin: 0 0 0.55rem;
+  color: var(--school-blue-dark);
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.achievement-card-copy > p {
+  margin: 0;
+  color: #4a515c;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.achievement-card-copy a {
+  color: var(--school-blue);
+  font-weight: 800;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.achievements-facebook-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.1rem;
+  border: 1px solid var(--school-blue);
+  border-radius: 999px;
+  color: var(--school-blue);
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.achievements-facebook-link:hover,
+.achievements-facebook-link:focus-visible {
+  color: var(--school-white);
+  background: var(--school-blue);
+}
+
+@media (max-width: 991.98px) {
+  .achievements-heading {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .achievement-slider .carousel-inner,
+  .achievement-slider .carousel-item,
+  .achievement-slider .carousel-item > .row,
+  .achievement-slider .carousel-item > .row > [class*="col-"] {
+    height: 28rem;
+  }
+
+  .achievement-slide-card {
+    grid-template-columns: 1fr;
+    height: 28rem;
+  }
+
+  .achievement-slide-card > img {
+    height: 13rem;
+    min-height: 13rem;
+  }
+
+  .achievement-slide-copy {
+    min-height: 15rem;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-card-featured {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-card,
+  .achievement-card-featured {
+    min-height: 13rem;
+  }
+
+  .achievement-slider .row {
+    --bs-gutter-x: 0.65rem;
+  }
+
+  .achievement-slider .carousel-inner,
+  .achievement-slider .carousel-item,
+  .achievement-slider .carousel-item > .row,
+  .achievement-slider .carousel-item > .row > [class*="col-"] {
+    height: 27rem;
+  }
+
+  .achievement-slide-card {
+    height: 27rem;
+    min-height: 27rem;
+  }
+
+  .achievement-slide-card > img {
+    height: 8.5rem;
+    min-height: 8.5rem;
+  }
+
+  .achievement-slide-copy {
+    min-height: 18.5rem;
+    padding: 0.75rem;
+  }
+
+  .achievement-slide-meta {
+    align-items: flex-start;
+    gap: 0.35rem;
+    font-size: 0.58rem;
+  }
+
+  .achievement-slide-meta span {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+
+  .achievement-slide-copy h3 {
+    font-size: 0.95rem;
+  }
+
+  .achievement-slide-copy p {
+    font-size: 0.72rem;
+    line-height: 1.42;
+  }
+
+  .achievement-card-copy {
+    padding: 1rem;
+  }
+
+  .achievement-card-meta {
+    align-items: flex-start;
+  }
+
+  .achievement-card-copy h3 {
+    font-size: 1.05rem;
+  }
+
+  .achievement-card-copy > p {
+    font-size: 0.82rem;
+  }
+}
+
+.testimonials-section {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(242, 140, 40, 0.10), transparent 22rem),
+    radial-gradient(circle at 88% 75%, rgba(18, 52, 106, 0.08), transparent 24rem),
+    var(--school-offwhite);
+}
+
+.testimonials-heading {
+  max-width: 46rem;
+}
+
+.testimonials-heading > p:not(.section-kicker) {
+  color: #4a515c;
+  line-height: 1.7;
+}
+
+.testimonial-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: clamp(1.4rem, 3vw, 2rem);
+  border: 1px solid #dde5ef;
+  border-radius: 1.25rem;
+  background: var(--school-white);
+  box-shadow: 0 0.8rem 2rem rgba(8, 29, 61, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 1.1rem 2.5rem rgba(8, 29, 61, 0.14);
+}
+
+.testimonial-mark {
+  position: absolute;
+  top: -0.75rem;
+  right: 1.25rem;
+  color: rgba(242, 140, 40, 0.13);
+  font-family: Georgia, serif;
+  font-size: 6.5rem;
+  line-height: 1;
+}
+
+.testimonial-rating {
+  position: relative;
+  margin-bottom: 1.1rem;
+  color: var(--school-orange);
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+}
+
+.testimonial-card blockquote {
+  position: relative;
+  flex: 1;
+  margin: 0 0 1.5rem;
+  color: #343b45;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.testimonial-person {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid #edf0f4;
+}
+
+.testimonial-avatar {
+  display: grid;
+  width: 3.1rem;
+  height: 3.1rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--school-white);
+  background: var(--school-blue);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.testimonial-person h3 {
+  margin: 0 0 0.15rem;
+  color: var(--school-blue-dark);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.testimonial-person p {
+  margin: 0;
+  color: #667080;
+  font-size: 0.82rem;
+}
