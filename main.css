@@ -3400,16 +3400,20 @@ section[id] {
   }
 
   .school-logo {
-    width: 2.75rem;
-    height: 2.75rem;
+    width: 3rem;
+    height: 3rem;
     flex: 0 0 auto;
   }
 
   .brand-school-name {
-    font-size: 0.9rem;
+    font-size: 1.70rem;
   }
 
-  .brand-tagline,
+  .brand-tagline {
+    font-size: 0.80rem;
+    font-weight: 600;
+  }
+
   .brand-affiliation {
     font-size: 0.58rem;
   }
@@ -3461,15 +3465,19 @@ section[id] {
   }
 
   .brand-school-name {
+    font-size: 1.60rem;
     white-space: nowrap;
   }
 
   .school-logo {
-    width: 2.35rem;
-    height: 2.35rem;
+    width: 2.65rem;
+    height: 2.65rem;
   }
 
-  .brand-tagline,
+  .brand-tagline {
+    font-size: 0.70rem;
+  }
+
   .brand-affiliation {
     font-size: 0.52rem;
   }
