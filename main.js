@@ -1,4 +1,26 @@
 
+  const activityAccordion = document.getElementById("schoolActivities");
+
+  if (activityAccordion) {
+    const activityItems = Array.from(activityAccordion.querySelectorAll(".accordion-item"));
+    const desktopActivities = window.matchMedia("(min-width: 992px)");
+
+    const syncActivityPanels = () => {
+      activityItems.forEach((item, index) => {
+        const button = item.querySelector(".accordion-button");
+        const panel = item.querySelector(".accordion-collapse");
+        const isExpanded = desktopActivities.matches || index === 0;
+
+        panel.classList.toggle("show", isExpanded);
+        button.classList.toggle("collapsed", !isExpanded);
+        button.setAttribute("aria-expanded", String(isExpanded));
+      });
+    };
+
+    syncActivityPanels();
+    desktopActivities.addEventListener("change", syncActivityPanels);
+  }
+
   const admissionStages = document.getElementById("admissionStages");
   const admissionNextButton = document.getElementById("admissionNextButton");
   const admissionPreviousButton = document.getElementById("admissionPreviousButton");
