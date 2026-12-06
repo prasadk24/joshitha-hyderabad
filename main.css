@@ -2689,8 +2689,8 @@ body {
   .admissions-students {
     min-height: 21rem;
     border-radius: 1rem 1rem 0 0;
-    background-position: right 40%;
-    background-size: auto 115%;
+    background-position: center center;
+    background-size: auto 100%;
   }
 
   .admissions-details {
