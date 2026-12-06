@@ -2336,6 +2336,52 @@ body {
   background: #fffaf4;
 }
 
+.academic-stage-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dce3ed;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.academic-stage-card img {
+  display: block;
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.academic-stage-card .academic-stage-secondary-image {
+  object-position: 70% center;
+}
+
+.academic-stage-card-body {
+  margin-top: auto;
+  padding: 1.1rem 1.25rem;
+}
+
+.academic-stage-card h3 {
+  margin: 0 0 0.4rem;
+  color: var(--school-blue-dark);
+  font-size: 1.1rem;
+  font-weight: 750;
+}
+
+.academic-stage-card p {
+  margin: 0;
+  color: #3f4650;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.academic-stage-card .academic-stage-grades {
+  margin-bottom: 0.55rem;
+  color: var(--school-orange);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
 @media (max-width: 991.98px) {
   .frsp-dropdown {
     width: 100%;
