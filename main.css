@@ -302,10 +302,10 @@ body {
   min-height: 28rem;
   overflow: hidden;
   border-radius: 1.5rem 1.5rem 0 0;
-  background-image: url("new-img/banner-desktop.png");
+  background-image: url("new-img/Joshitha-school-children.png");
   background-repeat: no-repeat;
-  background-position: right 42%;
-  background-size: auto 125%;
+  background-position: center center;
+  background-size: auto 100%;
   box-shadow: 0 1rem 2.5rem rgba(8, 29, 61, 0.18);
 }
 
